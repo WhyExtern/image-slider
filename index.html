@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Слайдер изображений</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="slider" aria-label="Слайдер изображений">
+    <div class="slider__frame">
+      <img class="slider__image" id="slide" src="images/1.jpg" alt="Изображение 1">
+    </div>
+
+    <div class="slider__controls">
+      <button class="slider__btn" id="prev" type="button" aria-label="Предыдущее изображение">Назад</button>
+      <p class="slider__counter" id="counter" aria-live="polite">Изображение 1 из 5</p>
+      <button class="slider__btn" id="next" type="button" aria-label="Следующее изображение">Вперёд</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
